@@ -1,0 +1,248 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #68141d;
+    padding: 20px;
+    color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+}
+
+.logo {
+    height: 70px;
+    width: 70px;
+    border-radius: 5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    margin: 0 15px;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+
+    ul {
+        display: none;
+        flex-direction: column;
+        background-color: #68141d;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        animation: slideDown 0.3s ease forwards;
+    }
+
+    ul.show {
+        display: flex;
+    }
+
+    ul li {
+        margin: 10px 0;
+        text-align: center;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+main {
+    padding: 20px;
+}
+
+/* Responsive Section Styles */
+.section-history {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 6em 0; 
+}
+
+.history-text {
+    width: 100%;
+    max-width: 500px; 
+    margin-bottom: 20px; 
+}
+
+.history-image {
+    width: 100%;
+    max-width: 400px; 
+    border-radius: 2rem;
+    padding: 20px;
+}
+
+/* Media Queries for Responsiveness */
+@media (min-width: 768px) {
+    .section-history {
+        flex-direction: row; 
+    }
+
+    .history-text {
+        margin-right: 20px; 
+    }
+
+    .history-image {
+        margin-left: 0;
+    }
+}
+
+
+
+/*formulaire de comande*/
+
+
+#contener-form {
+    background-color: white;
+    padding: 2rem; 
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px; 
+    margin: 0 auto; 
+}
+
+/* Responsive Form Elements */
+form {
+    display: flex;
+    flex-direction: column; 
+}
+
+/* Input and Select Styles */
+input[type="text"],
+input[type="tel"],
+select {
+    padding: 0.75rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus,
+select:focus {
+    border-color: #007BFF; 
+    outline: none;
+}
+
+/* Button Styles */
+button {
+    padding: 0.75rem;
+    background-color: #FF6A00; 
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #FF4D00; 
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    #contener-form {
+        padding: 1rem; 
+        margin: 1rem; 
+    }
+
+    /* Adjust input and select styles for smaller screens */
+    input[type="text"],
+    input[type="tel"],
+    select {
+        padding: 0.5rem; 
+    }
+
+    button {
+        padding: 0.5rem; 
+    }
+}
+
+/*acceuil premiere section*/
+
+#home {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 2rem; 
+    height: 100vh; 
+}
+
+/* Text and Image Styles */
+.home-text {
+    width: 100%;
+    max-width: 600px; 
+    text-align: center; 
+}
+
+.image-acceuil {
+    width: 100%; 
+    max-width: 400px; 
+    margin-top: 1rem; 
+}
+
+/* Media Queries for Responsiveness */
+@media (min-width: 768px) {
+    #home {
+        flex-direction: row; 
+    }
+
+    .home-text {
+        margin-right: 2rem; 
+        text-align: left; 
+    }
+
+    .image-acceuil {
+        margin-top: 0; 
+    }
+}
+
+/* Fade-in Animation */
+.fade-in {
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

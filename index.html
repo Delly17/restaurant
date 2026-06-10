@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="eco.css">
+    <link rel="stylesheet" href="apropo.css">
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .fade-in {
+            animation: fadeIn 2s ease-in-out;
+        }
+        .bg-animation {
+            background: linear-gradient(45deg, #68141d, #d15a09);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./images/delly.jpg" alt="Logo" class="logo" />
+        <STRong style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">RESTAURANT JIPE RAHA</STRong> 
+        <nav>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul id="menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="apropos.html"><i class="fas fa-info-circle"></i> À propos</a></li>
+                <li><a href="Galerie.html"><i class="fas fa-image"></i> Galerie</a></li>
+                <li><a href="commande.html"><i class="fas fa-shopping-cart"></i> Commande</a></li>
+                <li><a href="menu.html"><i class="fas fa-utensils"></i> Menu</a></li>
+            </ul>
+        </nav>
+    </header> <br><br><br><br>
+  
+          <!-- Page d'accueil -->
+          <section id="home" class="bg-animation h-screen flex items-center justify-between p-8">
+            <div class="home-text fade-in w-full max-w-lg">
+                <h2 class="text-4xl font-bold text-white mb-4">Bienvenue au restaurant Jipe Raha</h2>
+                <p class="text-lg text-white mb-6">Venez découvrir nos menus et des plats intéressants. Savourez chaque jour de 10h00 à 22h00.</p>
+                <button class="bg-orange-600 text-white py-2 px-4 rounded-md hover:bg-orange-500 transition">
+                    <a href="index.html" class="but-acceuil">Découvrez</a>
+                </button>
+            </div>
+            <div class="image-acceuil fade-in w-full max-w-md">
+                <img src="./images/kuku.jpg" alt="Restaurant" class="rounded-lg shadow-lg">
+            </div>
+        </section> <br><br>
+        
+        <script>
+            // Animation for text and image on load
+            window.onload = function() {
+                const textElements = document.querySelectorAll('.fade-in');
+                textElements.forEach((element, index) => {
+                    element.style.animationDelay = `${index * 0.5}s`;
+                });
+            };
+        </script>
+
+        <!-- Menu -->
+        <section id="menu" class="p-10">
+            <h2 class="text-2xl font-bold mb-4 text-center">Notre Menu</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Exemples de plats -->
+                <div class="border p-4 rounded-lg transition-transform transform hover:scale-105">
+                    <img src="./images/WhatsApp Image 2024-10-08 à 20.46.21_c0c7ed3f.jpg" alt="Plat 1" class="w-full h-48 object-cover mb-2 rounded-lg transition-transform transform hover:scale-110">
+                    <h3 class="font-semibold">Plat 1</h3>
+                    <p> Viande au riz</p>
+                    <p>Prix: 15$</p>
+                </div>
+                <div class="border p-4 rounded-lg transition-transform transform hover:scale-105">
+                    <img src="./images/8d0068f21f9bcc4c42c530be1557be31.jpg" alt="Plat 2" class="w-full h-48 object-cover mb-2 rounded-lg transition-transform transform hover:scale-110">
+                    <h3 class="font-semibold">Plat 2</h3>
+                    <p>soscisot</p>
+                    <p>Prix: 20$</p>
+                </div>
+                <div class="border p-4 rounded-lg transition-transform transform hover:scale-105">
+                    <img src="./images/poule.jpg" alt="Plat 2" class="w-full h-48 object-cover mb-2 rounded-lg transition-transform transform hover:scale-110">
+                    <h3 class="font-semibold">Plat 2</h3>
+                    <p>poule</p>
+                    <p>Prix: 20$</p>
+                </div>
+            </div> 
+            <button style="margin-top: 7px; background: #68141d; padding: 10px 15px; color: beige;"><a href="menu.html">En savoir plus</a></button>
+        </section>
+
+        </section>
+
+        <!-- À propos -->
+        <section id="about" class="p-10 bg-gray-100 text-center">
+            <h2 class="text-2xl font-bold mb-4">À propos de nous</h2>
+                <div class="histoire">
+                <h2 class="deux" style="text-decoration:underline; color:orangered;">Notre histoire</h2> <br>
+                <p>
+                    Situé au Ngagara, Restaurant Jipe Raha est un restaurant qui allie modernité et tradition. Notre chef, 
+                    passionné par la gastronomie, utilise des ingrédients frais et locaux pour créer des plats savoureux qui raviront vos papilles.
+                </p>
+            </div> <br>
+            <button><a href="apropos.html">En savoir plus</a></button>
+        </section>
+
+        <!-- Informations pratiques -->
+        <section id="info" class="p-10 text-center" >
+            <h2 class="text-2xl font-bold mb-4">Informations Pratiques</h2>
+            <p>Q3, Ngagara Pres de l'Universite espoir d'Afrique , Bujumbura/Burundi</p>
+            <p>Téléphone: +257 66508673</p>
+            <p>Heures d'ouverture: Lundi - Dimanche, 11h - 22h</p>
+        </section>
+
+        <!-- Galerie -->
+        <section id="gallery" class="p-10 bg-gray-100">
+            <h2 class="text-2xl font-bold mb-4 text-center">Galerie</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Exemples d'images -->
+                <img src="./images/WhatsApp Image 2024-10-08 à 20.46.17_f512b8f4.jpg" alt="Image 1" class="w-full h-48 object-cover rounded-lg">
+                <img src="./images/1acfb88db086cbec7dde3b31a5512e8f.jpg" alt="Image 2" class="w-full h-48 object-cover rounded-lg">
+                <img src="./images/WhatsApp Image 2024-09-21 à 15.40.13_c1a63774.jpg" alt="Image 3" class="w-full h-48 object-cover rounded-lg">
+                  <!-- Ajoutez d'autres images ici -->
+            </div>
+            <button style="margin-top: 14px;" ><a href="Galerie.html">En savoir plus</a></button>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="p-10">
+            <div class="conta">
+                <div class="contact-info">
+                    <div class="infotext">
+                    <h2>Informations de Contact</h2>
+                    <p><strong>Téléphone :</strong> +257 66508673</p>
+                    <p><strong>Adresse :</strong> Q2 Ngagagara, Bujumbura, Burundi</p>
+                    <p><strong>Email :</strong> infoRestaurantJR@gmail.com</p>
+                    <p>
+                        <a href="https://WWw.facebook.com/php?fbid=806924851543167&set=a.806923994876586&
+                        type=3&mibextid=rS40aB7S9Ucbxw6v"><i style="font-size: 20px; color: blue;" class="fab fa-facebook-f"></i></a>
+                        <a href="https://WWw.instagram.com/p/C8RsiYrNZrk/?igsh=NjZiM2M3MzIxNA==" class="text-gray-600 hover:text-gray-800"><i style="color: #d15a09; font-size: 20px;" class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/mshingelwa6650/status/1817853260341605?t=Uj0Fk3YI1owVV1SssS
+                        reIA&s=08"><i style="color: black; font-size: 20px;" class="fab fa-twitter"></i></a>
+                    </p>
+                    </div>
+                </div>
+                <div class="form-container">
+                    <h2>Laissez un Avis</h2>
+                    <form>
+                        <label for="name">Nom :</label>
+                        <input type="text" id="name" required>
+                        
+                        <label for="email">Email :</label>
+                        <input type="email" id="email" required>
+                        
+                        <label for="message">Votre Avis :</label>
+                        <textarea id="message" rows="5" required></textarea>
+                        
+                        <button type="submit">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+            
+        
+        </section> <br> <br>
+
+        <!-- Événements spéciaux -->
+        <section id="events" class="mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-center">Prochains Événements</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Événement -->
+                <div class="border p-4 rounded-lg shadow-lg transition-transform transform hover:scale-105" data-aos="fade-up">
+                    <h3 class="font-semibold">Soirée de femme - 08 Mars</h3>
+                    <p>Venez profiter d'une soirée de femme avec des musiciens locaux.</p>
+                    <p><strong>Prix:</strong> 30$</p>
+                </div>
+                <div class="border p-4 rounded-lg shadow-lg transition-transform transform hover:scale-105" data-aos="fade-up">
+                    <h3 class="font-semibold">Dégustation de Vins - 05 Avril</h3>
+                    <p>Participez à notre dégustation de vins avec un sommelier expert.</p>
+                    <p><strong>Prix:</strong> 25$</p>
+                </div>
+                <div class="border p-4 rounded-lg shadow-lg transition-transform transform hover:scale-105" data-aos="fade-up">
+                    <h3 class="font-semibold">Atelier Cuisine - 07 Mai</h3>
+                    <p>Apprenez à cuisiner des plats délicieux avec notre chef.</p>
+                    <p><strong>Prix:</strong> 50$</p>
+                </div>
+            
+            </div>
+        </section> <br>
+
+       
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+    <script>
+        $(document).ready(function() {
+    // Fonctionnalité du menu hamburger
+    $('#menu-toggle').click(function() {
+        $('#menu').toggleClass('hidden');
+    });
+
+    // Soumettre le formulaire de contact
+    $('#contact-form').submit(function(event) {
+        event.preventDefault();
+        alert('Votre message a été envoyé!');
+        $(this).trigger("reset"); // Réinitialiser le formulaire
+    });
+});
+
+$(document).ready(function() {
+    // Fonctionnalité du menu hamburger
+    $('#menu-toggle').click(function() {
+        $('#menu').toggleClass('hidden');
+    });
+});
+    // Soumettre le formulaire de contact
+    $('#contact-form').submit(function(event) {
+        event.preventDefault();
+        alert('Votre message a été envoyé!');
+        $(this).trigger("reset"); // Réinitialiser le formulaire
+    });
+
+    //avis aux clients
+    $(document).ready(function() {
+            $('#review-form').on('submit', function(e) {
+                e.preventDefault();
+                const review = $('#review').val();
+                alert('Merci pour votre avis : ' + review);
+                $('#review').val('');
+            });
+        });
+   
+    </script>
+    
+
+
+    <!-- Liens vers les réseaux sociaux -->
+
+    <footer>
+        <h2>Contactez-nous</h2>
+        <div class="contact-info">
+            <p>+257 66508673</p>
+            <p>info@restaurantJiperaha.com</p>
+            <p>Q3 Ngagara 2 Rue, Bujumbura/Burundi</p>
+        </div>
+        <div class="social-links">
+            <p>Suivez-nous</p>
+            <a href="https://WWw.facebook.com/php?fbid=806924851543167&set=a.806923994876586&
+            type=3&mibextid=rS40aB7S9Ucbxw6v"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://WWw.instagram.com/p/C8RsiYrNZrk/?igsh=NjZiM2M3MzIxNA==" class="text-gray-600 hover:text-gray-800"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/mshingelwa6650/status/1817853260341605?t=Uj0Fk3YI1owVV1SssS
+            reIA&s=08"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="language-switch">
+            <p>Changer la langue: <select style="background: black;" name="" id="">
+                <option value="">francais</option>
+                <option value="">Anglais</option>
+                <option value="">Swahili</option>
+            </select></p>
+        </div>
+        <p>© 2025 Restaurant Jipe Raha Tout droit réservé</p>
+        <p>OMEGA TECH LAB, Delly lehani</p>
+    </footer>
+    
+    <script>
+      const hamburger = document.getElementById('hamburger');
+    const menu = document.getElementById('menu');
+    const back = document.getElementById('back');
+
+    hamburger.addEventListener('click', () => {
+        menu.classList.toggle('active');
+    });
+
+    back.addEventListener('click', () => {
+        menu.classList.remove('active');
+    });
+    </script>
+    
+    <script src="eco.js"></script>
+</body>
+</html>

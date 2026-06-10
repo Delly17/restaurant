@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="eco.css">
+    <link rel="stylesheet" href="apropo.css">
+</head>
+<body>
+    <header>
+        <img src="./images/log1.jpg" alt="Logo" class="logo" />
+        <STRong style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">RESTAURANT JIPE RAHA</STRong> 
+        <nav>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul id="menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="apropos.html"><i class="fas fa-info-circle"></i> À propos</a></li>
+                <li><a href="Galerie.html"><i class="fas fa-image"></i> Galerie</a></li>
+                <li><a href="commande.html"><i class="fas fa-shopping-cart"></i> Commande</a></li>
+                <li><a href="menu.html"><i class="fas fa-utensils"></i> Menu</a></li>
+            </ul>
+        </nav>
+    </header>
+   <!-- <main>
+         Main content goes here 
+    </main>-->
+    <main class="p-10">
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-center">Découvrez nos plats!</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Images de la galerie -->
+                <img src="./images/1.jpg" alt="Plat 1" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/2.jpg" alt="Plat 2" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/3.jpg" alt="Plat 3" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/4.jpg" alt="Plat 2" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/5.jpg" alt="Plat 3" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/6.jpg" alt="Plat 2" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/9.jpg" alt="Plat 3" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/8.jpg" alt="Plat 2" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/WhatsApp Image 2024-10-08 à 20.46.17_38fb3ac1.jpg" alt="Plat 3" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/10.jpg" alt="Plat 2" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/11.jpg" alt="Plat 3" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/12.jpg" alt="Plat 2" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/kuk.jpg" alt="Plat 3" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/WhatsApp Image 2024-09-21 à 15.40.14_720a9473.jpg" alt="Plat 2" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/WhatsApp Image 2024-10-08 à 20.46.21_b24c5b10.jpg" alt="Plat 3" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/WhatsApp Image 2024-10-08 à 20.46.19_013c0ccd.jpg" alt="Plat 2" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/WhatsApp Image 2024-10-08 à 20.46.21_b24c5b10.jpg" alt="Plat 3" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <img src="./images/WhatsApp Image 2024-10-08 à 20.46.20_4bd73e5f.jpg" alt="Plat 3" class="w-full h-auto rounded-lg shadow-md transform transition duration-500 hover:scale-105">
+                <!-- Ajoutez d'autres images ici -->
+            </div>
+        </section>
+        <section>
+            <h2 class="text-2xl font-bold mb-4 text-center">Annonces</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="border p-4 rounded-lg shadow-lg transition-transform transform hover:scale-105">
+                    <h3 class="font-semibold">Nouvelle Collection</h3>
+                    <p>Découvrez notre nouvelle collection de plats saisonniers!</p>
+                </div>
+                <div class="border p-4 rounded-lg shadow-lg transition-transform transform hover:scale-105">
+                    <h3 class="font-semibold">Événements Spéciaux</h3>
+                    <p>Réservez votre place pour notre prochain événement culinaire!</p>
+                </div>
+            </div>
+            <button style="margin-top: 10px;"><a style="text-decoration: none; color: beige; font-weight: 900;" href="commande.html">Passer te commande</a></button>
+        </section>
+    </main>
+    <script>
+        $(document).ready(function() {
+    // Fonctionnalité du menu hamburger
+    $('#menu-toggle').click(function() {
+        $('#menu').toggleClass('hidden');
+    });
+
+    // Soumettre le formulaire de contact
+    $('#contact-form').submit(function(event) {
+        event.preventDefault();
+        alert('Votre message a été envoyé!');
+        $(this).trigger("reset"); // Réinitialiser le formulaire
+    });
+});
+
+$(document).ready(function() {
+    // Fonctionnalité du menu hamburger
+    $('#menu-toggle').click(function() {
+        $('#menu').toggleClass('hidden');
+    });
+});
+</script>
+<script>
+    document.getElementById('hamburger').addEventListener('click', function() {
+    const menu = document.getElementById('menu');
+    
+    // Toggle la classe active pour afficher ou cacher le menu
+    menu.classList.toggle('active');
+
+    // Animation des barres du hamburger
+    const bars = document.querySelectorAll('.bar');
+    bars.forEach((bar, index) => {
+        if (menu.classList.contains('active')) {
+            if (index === 0) {
+                bar.style.transform = 'rotate(45deg) translate(5px, 5px)';
+            } else if (index === 1) {
+                bar.style.opacity = '0';
+            } else if (index === 2) {
+                bar.style.transform = 'rotate(-45deg) translate(5px, -5px)';
+            }
+        } else {
+            bar.style.transform = 'rotate(0) translate(0, 0)';
+            bar.style.opacity = '1';
+        }
+    });
+});
+
+</script>
+<script>
+    //hamburger
+const mobileMenu = document.getElementById('mobile-menu');
+const navbar = document.getElementById('navbar');
+
+mobileMenu.addEventListener('click', () => {
+navbar.classList.toggle('active');
+});
+</script>
+<footer>
+    <h2>Contactez-nous</h2>
+    <div class="contact-info">
+        <p>+257 66508673</p>
+        <p>info@restaurantJiperaha.com</p>
+        <p>Q3 Ngagara 2 Rue, Bujumbura/Burundi</p>
+    </div>
+    <div class="social-links">
+        <p>Suivez-nous</p>
+        <a href="https://WWw.facebook.com/php?fbid=806924851543167&set=a.806923994876586&
+        type=3&mibextid=rS40aB7S9Ucbxw6v"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://WWw.instagram.com/p/C8RsiYrNZrk/?igsh=NjZiM2M3MzIxNA==" class="text-gray-600 hover:text-gray-800"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/mshingelwa6650/status/1817853260341605?t=Uj0Fk3YI1owVV1SssS
+        reIA&s=08"><i class="fab fa-twitter"></i></a>
+    </div>
+    <div class="language-switch">
+        <p>Changer la langue: <select style="background: black;" name="" id="">
+            <option value="">francais</option>
+            <option value="">Anglais</option>
+            <option value="">Swahili</option>
+        </select></p>
+    </div>
+    <p>© 2025 Restaurant Jipe Raha Tout droit réservé</p>
+    <p>OMEGA TECH LAB, Galilee design</p>
+</footer>
+
+    <script src="eco.js"></script>
+</body>
+</html>

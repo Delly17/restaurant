@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="eco.css">
+    <link rel="stylesheet" href="apropo.css">
+  
+</head>
+<body>
+    <header>
+        <img src="./images/log1.jpg" alt="Logo" class="logo" />
+        <STRong style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">RESTAURANT JIPE RAHA</STRong> 
+        <nav>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul id="menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="apropos.html"><i class="fas fa-info-circle"></i> À propos</a></li>
+                <li><a href="Galerie.html"><i class="fas fa-image"></i> Galerie</a></li>
+                <li><a href="commande.html"><i class="fas fa-shopping-cart"></i> Commande</a></li>
+                <li><a href="menu.html"><i class="fas fa-utensils"></i> Menu</a></li>
+            </ul>
+        </nav>
+    </header> <br><br><br> <br><br>
+  
+        
+<div class="contai">
+    <div class="image">
+        <img src="./images/kuku.jpg" alt="Plat du restaurant" style="width: 100%; border-radius: 8px;">
+    </div>
+    <div class="text">
+        <h2>Notre Histoire</h2>
+        <p>
+            Situé au cœur de la ville, Gourmet Bistro est un restaurant qui allie modernité et tradition. Notre chef, 
+            passionné par la gastronomie, utilise des ingrédients frais et locaux pour créer des plats savoureux qui raviront vos papilles.
+        </p>
+
+        <h2>Notre Philosophie</h2>
+        <p>
+            Nous croyons que la qualité des ingrédients est essentielle pour offrir une expérience culinaire inoubliable. 
+            Chaque plat est préparé avec soin, en respectant les saisons et les produits du terroir.
+        </p>
+
+        <h2>Pourquoi Nous Choisir?</h2>
+        <ul>
+            <li>Une ambiance chaleureuse et accueillante</li>
+            <li>Un menu varié pour tous les goûts</li>
+            <li>Un service exceptionnel et attentionné</li>
+        </ul>
+    </div>
+</div>
+    <section class="about-section"> 
+        <div class="specials">
+            <h2>Nos Spécialités</h2>
+            <div class="special-item">
+                <img src="./images/kuku.jpg" alt="Steak tartare">
+                <div class="special-info">
+                    <h3>Steak Tartare Fins</h3>
+                    <p>20</p>
+                </div>
+            </div>
+            <div class="special-item">
+                <img src="./images/11.jpg" alt="Soupe de poulet">
+                <div class="special-info">
+                    <h3>Soupe de Poulet Crémeuse</h3>
+                    <p>15</p>
+                </div>
+            </div>
+            <div class="special-item">
+                <img src="./images/poule.jpg" alt="Oeufs sur toast">
+                <div class="special-info">
+                    <h3>Oeufs Boulés sur Toast</h3>
+                    <p>$12</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="conta">
+        <div class="contact-info">
+            <h2>Informations de Contact</h2>
+            <p><strong>Téléphone :</strong> +257 66508673</p>
+            <p><strong>Adresse :</strong> Q2 Ngagagara, Bujumbura, Burundi</p>
+            <p><strong>Email :</strong> infoRestaurantJR@gmail.com</p>
+            <h2>Suivez-Nous</h2>
+            <p>
+                <a href="#" style="color: #6c2a2a;">Facebook</a> | 
+                <a href="#" style="color: #6c2a2a;">Instagram</a> | 
+                <a href="#" style="color: #6c2a2a;">Twitter</a>
+            </p>
+        </div>
+        <div class="form-container">
+            <h2>Laissez un Avis</h2>
+            <form>
+                <label for="name">Nom :</label>
+                <input type="text" id="name" required>
+                
+                <label for="email">Email :</label>
+                <input type="email" id="email" required>
+                
+                <label for="message">Votre Avis :</label>
+                <textarea id="message" rows="5" required></textarea>
+                
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+    </div>
+    
+
+    <footer>
+        <h2>Contactez-nous</h2>
+        <div class="contact-info">
+            <p>+257 66508673</p>
+            <p>info@restaurantJiperaha.com</p>
+            <p>Q3 Ngagara 2 Rue, Bujumbura/Burundi</p>
+        </div>
+        <div class="social-links">
+            <p>Suivez-nous</p>
+            <a href="https://WWw.facebook.com/php?fbid=806924851543167&set=a.806923994876586&
+            type=3&mibextid=rS40aB7S9Ucbxw6v"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://WWw.instagram.com/p/C8RsiYrNZrk/?igsh=NjZiM2M3MzIxNA==" class="text-gray-600 hover:text-gray-800"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/mshingelwa6650/status/1817853260341605?t=Uj0Fk3YI1owVV1SssS
+            reIA&s=08"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="language-switch">
+            <p>Changer la langue: <select style="background: black;" name="" id="">
+                <option value="">francais</option>
+                <option value="">Anglais</option>
+                <option value="">Swahili</option>
+            </select></p>
+        </div>
+        <p>© 2025 Restaurant Jipe Raha Tout droit réservé</p>
+        <p>OMEGA TECH LAB, Galilee design</p>
+    </footer>
+    <script src="eco.js"></script>
+</body>
+</html>
+       
+  
+

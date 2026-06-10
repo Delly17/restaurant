@@ -1,0 +1,249 @@
+/*about section*/
+
+.specials {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.specials h2 {
+    font-size: 32px;
+    color: #8B1A1A; /* Rouge bordeaux */
+    margin-bottom: 30px;
+}
+
+.special-item {
+    display: inline-block;
+    width: 30%;
+    margin: 0 10px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.special-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.special-info h3 {
+    color: #8B1A1A;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.special-info p {
+    font-size: 18px;
+    color: #F47C00; /* Orange */
+    margin-top: 10px;
+}
+ /* Responsive Design */
+@media (max-width: 1200px) {
+
+    .special-item {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .special-item {
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    .special-info h3 {
+        font-size: 18px;
+    }
+
+    .special-info p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+  
+    .specials h2 {
+        font-size: 28px;
+    }
+
+    .special-item {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .special-info h3 {
+        font-size: 20px;
+    }
+
+    .special-info p {
+      font-size: 14px;
+    }
+}
+
+/*contai */
+.contai {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.text {
+    flex: 1;
+    padding: 20px;
+}
+.image {
+    flex: 0 0 40%; /* Laisse 40% pour l'image */
+    max-width: 300px; /* Limite la largeur de l'image */
+    margin-right: 20px;
+}
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+h2 {
+    color: #e67e22; /* Orange */
+}
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .contai {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .image {
+        margin-right: 0;
+        margin-bottom: 20px;
+        max-width: 100%;
+    }
+    h1 {
+        font-size: 2em;
+    }
+}
+
+
+/*contacts*/
+.conta {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.contact-info {
+    flex: 1;
+    padding-right: 20px;
+}
+.infotext{
+    font-size: 20px;
+    margin-top: 4em;
+}
+.form-container {
+    flex: 1;
+    padding-left: 20px;
+}
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+h2 {
+    color: #e67e22; /* Orange */
+}
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+label {
+    margin-bottom: 5px;
+}
+input, textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+button {
+    padding: 10px;
+    background-color: #e67e22; /* Orange */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #d76e1e; /* Couleur plus foncée au survol */
+}
+@media (max-width: 600px) {
+    .conta {
+        flex-direction: column;
+    }
+    .contact-info, .form-container {
+        padding: 10px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+}
+
+textarea{
+    resize: none;
+}
+
+/*footer*/
+footer {
+    background-color:#68141d; /* Rouge Bordeaux */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+footer h2 {
+    margin: 0;
+    color: #E67E22; /* Orange */
+}
+footer .contact-info, footer .social-links {
+    margin: 10px 0;
+}
+footer .social-links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+footer .language-switch {
+    margin-top: 10px;
+}
+footer a:hover {
+    color: #E67E22; /* Orange */
+}
+@media (max-width: 600px) {
+    footer {
+        padding: 15px;
+    }
+    footer .social-links {
+        display: block;
+    }
+    footer .social-links a {
+        display: block;
+        margin: 5px 0;
+    }
+}
